@@ -1,0 +1,16 @@
+<div class="content-container">
+  <div class="card-excluir" *ngIf="cliente; else carregando">
+    <h2>Excluir Cliente</h2>
+    <p>Deseja realmente remover <strong>{{ cliente.nome }}</strong>?</p>
+    <div class="button-group">
+      <button (click)="confirmar()" class="btn-perigo">Sim, Excluir</button>
+      <button routerLink="/consultar" class="btn-cancelar">Cancelar</button>
+    </div>
+  </div>
+  
+  <ng-template #carregando>
+    <div class="card-excluir">
+      <p>Buscando dados do cliente...</p>
+    </div>
+  </ng-template>
+</div>

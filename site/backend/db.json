@@ -1,0 +1,59 @@
+{
+  "clientes": [
+    {
+      "id": "1",
+      "nome": "Enzo",
+      "email": "enzo@gmail.com",
+      "telefone": "(11)97654-0075"
+    },
+    {
+      "id": "2",
+      "nome": "Valentina",
+      "email": "valentina@gmail.com",
+      "telefone": "(11)98765-9087"
+    },
+    {
+      "nome": "Cristian Gonçalves",
+      "email": "cristiangoncalves1322@gmail.com",
+      "telefone": "(11)66666-666",
+      "id": "7BTKlDUId8g"
+    },
+    {
+      "nome": "Cristian Gonçalves",
+      "email": "cristiangoncalves1322@gmail.com",
+      "telefone": "(11)66666-666",
+      "id": "9vH3J6nz7Yw"
+    },
+    {
+      "nome": "Cristian Gonçalves",
+      "email": "cristiangoncalves1322@gmail.com",
+      "telefone": "(11)66666-665",
+      "id": "LxPayQm"
+    },
+    {
+      "nome": "",
+      "email": "",
+      "telefone": "",
+      "id": "z0d0UDd"
+    },
+    {
+      "nome": "",
+      "email": "",
+      "telefone": "",
+      "id": "qmlDVI3"
+    },
+    {
+      "nome": "vv",
+      "email": "ggg",
+      "telefone": "ggg",
+      "id": "2VcDR42"
+    },
+    {
+      "nome": "João Pedro",
+      "email": "emailgenerico123@gmail.com",
+      "telefone": "(11)66666-666 ",
+      "id": "kB7PSid"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

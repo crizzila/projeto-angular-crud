@@ -1,0 +1,25 @@
+<div class="form-container">
+  <h2>Cadastrar Novo Cliente</h2>
+  
+  <form (ngSubmit)="salvar()">
+    <div class="input-group">
+      <label>Nome Completo</label>
+      <input type="text" name="nome" [(ngModel)]="novoCliente.nome" placeholder="Ex: Crisszila Silva" required>
+    </div>
+
+    <div class="input-group">
+      <label>E-mail</label>
+      <input type="email" name="email" [(ngModel)]="novoCliente.email" placeholder="email@exemplo.com" required>
+    </div>
+
+    <div class="input-group">
+      <label>Telefone</label>
+      <input type="text" name="telefone" [(ngModel)]="novoCliente.telefone" placeholder="(11) 99999-9999" required>
+    </div>
+
+    <div class="button-group">
+      <button type="submit" class="btn-salvar">Salvar Cliente</button>
+      <button type="button" class="btn-cancelar" routerLink="/consultar">Cancelar</button>
+    </div>
+  </form>
+</div>
